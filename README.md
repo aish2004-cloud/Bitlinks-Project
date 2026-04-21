@@ -50,7 +50,7 @@
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/2000Deba/BitLinks.git
+   git clone https://github.com/aish2004-cloud/BitLinks.git
    cd BitLinks
    ```
 
@@ -124,12 +124,6 @@ Contributions are welcome! Here's how to get started:
 5. Open a Pull Request
 
 Please open an issue first for major changes to discuss what you'd like to change.
-
----
-
-## 📄 License
-
-This project is licensed under the [MIT License](LICENSE).
 
 ---
 
